@@ -69,7 +69,6 @@
     "label": "岩元素",
     "file": "element_geo.png"
   },
-  
   {
     "code": "zzz_physical",
     "label": "物理属性",
@@ -124,5 +123,5 @@
     "code": "zzz_lumiflux",
     "label": "流明属性",
     "file": "zzz_lumiflux.png"
-  },
+  }
 ]
