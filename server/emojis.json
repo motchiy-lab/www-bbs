@@ -68,5 +68,61 @@
     "code": "geo",
     "label": "岩元素",
     "file": "element_geo.png"
-  }
+  },
+  
+  {
+    "code": "zzz_physical",
+    "label": "物理属性",
+    "file": "zzz_physical.png"
+  },
+  {
+    "code": "zzz_fire",
+    "label": "火属性",
+    "file": "zzz_fire.png"
+  },
+  {
+    "code": "zzz_ice",
+    "label": "氷属性",
+    "file": "zzz_ice.png"
+  },
+  {
+    "code": "zzz_electric",
+    "label": "電気属性",
+    "file": "zzz_electric.png"
+  },
+  {
+    "code": "zzz_ether",
+    "label": "エーテル属性",
+    "file": "zzz_ether.png"
+  },
+  {
+    "code": "zzz_wind",
+    "label": "風属性",
+    "file": "zzz_wind.png"
+  },
+  {
+    "code": "zzz_frost",
+    "label": "霜烈属性",
+    "file": "zzz_frost.png"
+  },
+  {
+    "code": "zzz_auric_ink",
+    "label": "玄墨属性",
+    "file": "zzz_auric_ink.png"
+  },
+  {
+    "code": "zzz_honed_edge",
+    "label": "凛刃属性",
+    "file": "zzz_honed_edge.png"
+  },
+  {
+    "code": "zzz_genesis_flare",
+    "label": "燎源属性",
+    "file": "zzz_genesis_flare.png"
+  },
+  {
+    "code": "zzz_lumiflux",
+    "label": "流明属性",
+    "file": "zzz_lumiflux.png"
+  },
 ]
