@@ -34,6 +34,33 @@
     "label": "ボトルメール",
     "file": "bottle_mail.png"
   },
+  
+  {
+    "code": "mc_motchiy",
+    "label": "MotchiyのMinecraftスキン",
+    "file": "mc_motchiy.png"
+  },
+  {
+    "code": "mc_parinai_yamamoto",
+    "label": "パーリナイ山本のMinecraftスキン",
+    "file": "mc_parinai_yamamoto.png"
+  },
+  {
+    "code": "mc_takutan",
+    "label": "たくたんのMinecraftスキン",
+    "file": "mc_takutan.png"
+  },
+  {
+    "code": "mc_marugame_senpai",
+    "label": "丸亀先輩のMinecraftスキン",
+    "file": "mc_marugame_senpai.png"
+  },
+  {
+    "code": "mc_charity",
+    "label": "チャリティちゃんのMinecraftスキン",
+    "file": "mc_charity.png"
+  },
+  
   {
     "code": "anemo",
     "label": "風元素",
@@ -69,6 +96,7 @@
     "label": "岩元素",
     "file": "element_geo.png"
   },
+  
   {
     "code": "zzz_physical",
     "label": "物理属性",
