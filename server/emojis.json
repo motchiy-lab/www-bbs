@@ -98,6 +98,42 @@
   },
   
   {
+    "code": "hsr_fire",
+    "label": "火属性",
+    "file": "hsr_fire.png"
+  },
+  {
+    "code": "hsr_ice",
+    "label": "氷属性",
+    "file": "hsr_ice.png"
+  },
+  {
+    "code": "hsr_imaginary",
+    "label": "虚数属性",
+    "file": "hsr_imaginary.png"
+  },
+  {
+    "code": "hsr_physical",
+    "label": "物理属性",
+    "file": "hsr_物理.png"
+  },
+  {
+    "code": "hsr_quantum",
+    "label": "量子属性",
+    "file": "hsr_quantum.png"
+  },
+  {
+    "code": "hsr_thunder",
+    "label": "雷属性",
+    "file": "hsr_thunder.png"
+  },
+  {
+    "code": "hsr_wind",
+    "label": "風属性",
+    "file": "hsr_wind.png"
+  },
+  
+  {
     "code": "zzz_physical",
     "label": "物理属性",
     "file": "zzz_physical.png"
